@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://compilr.dev/docs
+    about: Check the documentation before filing an issue
+  - name: CLI Tool
+    url: https://github.com/compilr-dev/cli
+    about: Looking for the CLI tool? It has its own repo
