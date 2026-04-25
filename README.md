@@ -14,7 +14,7 @@
 
 [![Latest Release](https://img.shields.io/github/v/release/compilr-dev/desktop)](https://github.com/compilr-dev/desktop/releases/latest)
 [![License: FSL-1.1-MIT](https://img.shields.io/badge/License-FSL--1.1--MIT-blue.svg)](https://fsl.software/)
-[![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey)]()
+![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey)
 
 > [!WARNING]
 > This app is in beta. All features are free during the beta period. Pricing will be introduced after beta ends.
@@ -97,4 +97,4 @@ See the [CLI repo](https://github.com/compilr-dev/cli) for details.
 
 ---
 
-Built by [Carmelo Scozzola](https://github.com/scozzola)
+Built by Carmelo Scozzola — [compilr.dev](https://compilr.dev)
