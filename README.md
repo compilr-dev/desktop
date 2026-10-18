@@ -49,6 +49,13 @@ Spawn specialist agents (Developer, Architect, Researcher, Editor, Analyst) that
 ### Structured Models & Visual Editors
 Interactive model visualizers for Application Models, Research Models, Business Models, Brand Models, Curriculum Models, and Book Models. Not just text — structured, editable, visual.
 
+### Canvases
+Diagrams, charts, interactive HTML and 3D scenes, built with you or by an agent and edited live. A canvas opens in its own tab, picks up your theme, and an agent's changes appear as they happen.
+
+- **3D scenes** — describe a space and walk through it. Six standard viewpoints, `F` to frame what you have selected, layers you can show and hide, and saved views that remember both the camera and the layers.
+- **Exports that keep working** — a scene exports as `.glb` for anything that reads 3D, or as a self-contained HTML page that carries your saved views as a tour.
+- **Screenshots** — agents can see a canvas they have drawn, not just the code behind it.
+
 ### Code Editor & Terminal
 CodeMirror 6 with 10 language modes, code folding, syntax highlighting. Integrated terminal with xterm.js + node-pty. Full development environment inside the app.
 
@@ -57,6 +64,8 @@ CodeMirror 6 with 10 language modes, code folding, syntax highlighting. Integrat
 - **Plan mode** — Agent plans before acting, you approve before execution
 - **Context compaction** — Smart memory management for long sessions
 - **Project scaffolding** — Generate full-stack projects from Application Models
+- **Open to the Side** — right-click anything in the left panel to open it beside what you are reading
+- **Switch provider mid-session** — change model or provider without losing the conversation
 
 ### Export & Integration
 - Export to PDF, HTML, DOCX
